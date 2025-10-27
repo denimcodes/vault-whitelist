@@ -7,6 +7,7 @@ skip-lint = false
 
 [programs.localnet]
 vault = "21KtwLdatXy7HXgyK8ohho4cKuTmjMtT4MogkNVAy4Ar"
+whitelist-transfer-hook = "9qe823Bfq9PoBeELeCWCjb3L3S7iHGxFJGxWUDatRb5F"
 
 [registry]
 url = "https://api.apr.dev"
